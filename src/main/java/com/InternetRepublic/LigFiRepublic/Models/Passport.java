@@ -15,5 +15,5 @@ public class Passport {
     private String LastName;
 
     private String Rank;
-    private long Ural_Franks;
+    private long Neo_tokens;
 }
